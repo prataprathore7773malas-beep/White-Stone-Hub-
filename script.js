@@ -1,5 +1,5 @@
 /*==================================================
-        WHITE STONE HUB
+        HARSH STONE HUB
       PREMIUM WEBSITE JS
             PART 1
 ==================================================*/
@@ -171,7 +171,7 @@ document.addEventListener("click",(e)=>{
     }
 
 });/*==================================================
-        WHITE STONE HUB
+        HARSH STONE HUB
       PREMIUM WEBSITE JS
             PART 2
 ==================================================*/
@@ -402,7 +402,7 @@ console.clear();
 
 console.log(
 
-"%cWHITE STONE HUB",
+"%cHARSH STONE HUB",
 
 "color:#D4AF37;font-size:28px;font-weight:bold;"
 
@@ -444,7 +444,7 @@ if (enquiryForm) {
         const requirement = document.getElementById("requirement").value.trim();
 
         const message =
-`🪨 White Stone Hub Enquiry
+`🪨 Harsh Stone Hub Enquiry
 
 👤 Name: ${name}
 
